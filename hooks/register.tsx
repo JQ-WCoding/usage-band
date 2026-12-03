@@ -64,7 +64,7 @@ const COMPACT_SHOW_AT = 20
 
 export const compactTone = (left: number): Color => (left <= 10 ? 'error' : 'warning')
 
-export const level = (percent: number): Color => (percent >= 85 ? 'error' : percent >= 50 ? 'warning' : 'success')
+export const level = (percent: number): Color => (percent >= 85 ? 'error' : percent >= 60 ? 'warning' : 'success')
 
 export const toUsage = (
   context: SessionContextUsage,

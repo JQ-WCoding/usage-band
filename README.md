@@ -33,8 +33,8 @@ The bar and percentage of each segment (CTX, 5H, 7D, SPEND) change color with us
 
 | Usage | Color |
 | --- | --- |
-| under 50% | green |
-| 50% – 84% | yellow |
+| under 60% | green |
+| 60% – 84% | yellow |
 | 85% and above | red |
 | no data yet (`–%`) | gray |
 
